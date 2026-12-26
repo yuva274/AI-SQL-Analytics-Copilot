@@ -360,6 +360,16 @@ flowchart TD
 - **Business Intelligence:** Automated insights and interactive Plotly charts.
 - **Machine Learning:** Random Forest-based sales forecasting.
 
+
+## Testing and Validation
+
+- Verified LLM-based SQL generation.
+- Tested RAG-based schema retrieval.
+- Validated SQL execution and automatic error correction.
+- Tested blocking of DELETE, UPDATE, INSERT, DROP TABLE, and multiple SQL statements.
+- Verified business insights and visualization workflows.
+- Compared Random Forest forecasting performance against a baseline model.
+
 ---
 
 **If you find this project interesting, consider giving the repository a star!**
