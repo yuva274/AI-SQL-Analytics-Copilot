@@ -1,0 +1,87 @@
+==================================================
+TABLE: olist_customers_dataset
+==================================================
+Column: customer_id | Type: TEXT
+Column: customer_unique_id | Type: TEXT
+Column: customer_zip_code_prefix | Type: INTEGER
+Column: customer_city | Type: TEXT
+Column: customer_state | Type: TEXT
+
+==================================================
+TABLE: olist_geolocation_dataset
+==================================================
+Column: geolocation_zip_code_prefix | Type: INTEGER
+Column: geolocation_lat | Type: REAL
+Column: geolocation_lng | Type: REAL
+Column: geolocation_city | Type: TEXT
+Column: geolocation_state | Type: TEXT
+
+==================================================
+TABLE: olist_order_items_dataset
+==================================================
+Column: order_id | Type: TEXT
+Column: order_item_id | Type: INTEGER
+Column: product_id | Type: TEXT
+Column: seller_id | Type: TEXT
+Column: shipping_limit_date | Type: TEXT
+Column: price | Type: REAL
+Column: freight_value | Type: REAL
+
+==================================================
+TABLE: olist_order_payments_dataset
+==================================================
+Column: order_id | Type: TEXT
+Column: payment_sequential | Type: INTEGER
+Column: payment_type | Type: TEXT
+Column: payment_installments | Type: INTEGER
+Column: payment_value | Type: REAL
+
+==================================================
+TABLE: olist_order_reviews_dataset
+==================================================
+Column: review_id | Type: TEXT
+Column: order_id | Type: TEXT
+Column: review_score | Type: INTEGER
+Column: review_comment_title | Type: TEXT
+Column: review_comment_message | Type: TEXT
+Column: review_creation_date | Type: TEXT
+Column: review_answer_timestamp | Type: TEXT
+
+==================================================
+TABLE: olist_orders_dataset
+==================================================
+Column: order_id | Type: TEXT
+Column: customer_id | Type: TEXT
+Column: order_status | Type: TEXT
+Column: order_purchase_timestamp | Type: TEXT
+Column: order_approved_at | Type: TEXT
+Column: order_delivered_carrier_date | Type: TEXT
+Column: order_delivered_customer_date | Type: TEXT
+Column: order_estimated_delivery_date | Type: TEXT
+
+==================================================
+TABLE: olist_products_dataset
+==================================================
+Column: product_id | Type: TEXT
+Column: product_category_name | Type: TEXT
+Column: product_name_lenght | Type: REAL
+Column: product_description_lenght | Type: REAL
+Column: product_photos_qty | Type: REAL
+Column: product_weight_g | Type: REAL
+Column: product_length_cm | Type: REAL
+Column: product_height_cm | Type: REAL
+Column: product_width_cm | Type: REAL
+
+==================================================
+TABLE: olist_sellers_dataset
+==================================================
+Column: seller_id | Type: TEXT
+Column: seller_zip_code_prefix | Type: INTEGER
+Column: seller_city | Type: TEXT
+Column: seller_state | Type: TEXT
+
+==================================================
+TABLE: product_category_name_translation
+==================================================
+Column: product_category_name | Type: TEXT
+Column: product_category_name_english | Type: TEXT

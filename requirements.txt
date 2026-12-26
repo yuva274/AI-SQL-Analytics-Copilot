@@ -1,0 +1,14 @@
+pandas
+numpy
+sqlalchemy
+streamlit
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langgraph
+python-dotenv
+scikit-learn
+sentence-transformers
+faiss-cpu
+plotly

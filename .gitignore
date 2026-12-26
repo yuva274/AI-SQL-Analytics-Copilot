@@ -1,0 +1,15 @@
+# API keys
+.env
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Dataset files
+data/raw/*.csv
+data/olist.db
+
+# Temporary files
+.ipynb_checkpoints/
+.streamlit/secrets.toml
