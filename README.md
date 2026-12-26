@@ -320,6 +320,16 @@ AI / Machine Learning Developer | Data Science Enthusiast
 - LangChain and LangGraph
 - Streamlit
 - Hugging Face
+## Project Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### SQL Query Results
+![SQL Results](screenshots/sql-results.png)
+
+### Business Insights
+![Business Insights](screenshots/business-insights.png)
 
 ---
 
