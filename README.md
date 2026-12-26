@@ -330,6 +330,25 @@ AI / Machine Learning Developer | Data Science Enthusiast
 
 ### Business Insights
 ![Business Insights](screenshots/business-insights.png)
+## System Architecture
+
+```mermaid
+flowchart TD
+    A[User - Natural Language Query] --> B[Streamlit UI]
+    B --> C[LangGraph AI Agent]
+    C --> D[RAG - FAISS Schema Retrieval]
+    D --> E[LLM - Groq]
+    E --> F[SQL Generation]
+    F --> G[SQL Validation - SQLGlot]
+    G --> H[SQLite Database]
+    H --> I[Pandas Business Analytics]
+    I --> J[Plotly Visualizations]
+    C --> K[Automatic SQL Correction]
+    K --> F
+    I --> L[Random Forest Sales Forecasting]
+    J --> M[Streamlit Dashboard]
+    L --> M
+```
 
 ---
 
