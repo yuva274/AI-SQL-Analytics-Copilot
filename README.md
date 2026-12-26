@@ -348,7 +348,17 @@ flowchart TD
     I --> L[Random Forest Sales Forecasting]
     J --> M[Streamlit Dashboard]
     L --> M
+
 ```
+## Key AI Capabilities
+
+- **LLM Integration:** Natural-language-to-SQL generation using Groq.
+- **Agentic AI:** LangGraph workflow for multi-step query processing.
+- **RAG:** FAISS-based database schema retrieval.
+- **Self-Correction:** Automatic SQL error detection and correction.
+- **SQL Security:** Read-only query validation using SQLGlot.
+- **Business Intelligence:** Automated insights and interactive Plotly charts.
+- **Machine Learning:** Random Forest-based sales forecasting.
 
 ---
 
